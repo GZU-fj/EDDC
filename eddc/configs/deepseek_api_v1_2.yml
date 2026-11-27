@@ -1,0 +1,56 @@
+# EDDC v1.2 action-equivalent semantic repair configuration.
+# API keys must be provided through OPENAI_API_KEY, not committed here.
+method_semantics_version: eddc-canonical-v1.2
+
+eddc:
+  enabled: true
+  lcs_threshold: 0.5
+
+selection:
+  audit_selection: "old_risk"
+
+kill_chain:
+  history_window_steps: 3
+  confidence_decay_per_step: 15
+  remote_risk_enabled: true
+
+action_semantics:
+  enabled: true
+  path: "action_semantics/cage4.yml"
+
+prompts:
+  impact: "prompts/impact_prompt.yml"
+  kill_chain: "prompts/kill_chain_prompt.yml"
+  audit: "prompts/audit_compact_prompt.yml"
+  audit_original: "prompts/audit_original_compact_prompt.yml"
+  audit_generated: "prompts/audit_generated_compact_prompt.yml"
+  strategy_generation: "prompts/strategy_generation_compact_prompt.yml"
+
+fallback:
+  action: "Monitor"
+
+backend:
+  type: "openai_compatible"
+  base_url: "https://api.deepseek.com"
+  model: "deepseek-v4-flash"
+  temperature: 0.0
+  max_tokens: 3072
+  stage_max_tokens:
+    audit: 4096
+  response_format:
+    type: "json_object"
+  flatten_messages_for_api: false
+  extra_generate_kwargs:
+    extra_body:
+      thinking:
+        type: "disabled"
+
+local_model:
+  enabled: false
+  required: false
+  max_new_tokens: 1024
+  max_input_tokens: 12000
+  temperature: 0.0
+  repetition_penalty: 1.05
+  load_in_8bit: false
+  load_in_4bit: false

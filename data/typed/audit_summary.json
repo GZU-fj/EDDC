@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "record_count": 500,
+  "claim_count": 709,
+  "metric_count": 39,
+  "source_files": 24,
+  "anomaly_count": 0,
+  "duplicate_ids": 0,
+  "missing_results": 0,
+  "orphan_results": 0,
+  "wrong_input_bindings": 0,
+  "development_evaluation_mixing": 0,
+  "scoring_version": "native-facts-v2.1",
+  "additional_model_calls": 0,
+  "additional_policy_forwards": 0,
+  "tree_fits": 0,
+  "rescored_claims": 0,
+  "scope": "public saved-record identity, rule-path replay, typed arithmetic and existing EDDC evidence pointers; historical sidecar hashes only; no label reassessment"
+}

@@ -1,0 +1,12 @@
+# Modified by the EDDC project. Completion token limit.
+# Source: r4wd3r/llms-are-acd, revision 4f5be259847dfcb512b904efd0e054cc4783324e.
+# See docs/THIRD_PARTY.md for the upstream Apache-2.0 license and component notices.
+backend: "deepseek"
+model_name: "deepseek/deepseek-chat"
+batch_size: 1
+seed: 42069
+episodes: 1000
+generate:
+  max_new_tokens: 64
+  max_length: 1024
+  temperature: 0.9

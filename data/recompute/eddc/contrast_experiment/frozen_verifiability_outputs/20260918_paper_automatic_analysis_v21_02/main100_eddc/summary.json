@@ -1,0 +1,470 @@
+{
+  "C": 0,
+  "M": 243,
+  "U": 1065,
+  "applicable": 100,
+  "assigned": 100,
+  "completed": 100,
+  "eligibility_states": {
+    "APPLICABLE": 100
+  },
+  "episodes": {
+    "0": {
+      "C": 0,
+      "M": 21,
+      "U": 193,
+      "applicable": 20,
+      "assigned": 20,
+      "completed": 20,
+      "eligibility_states": {
+        "APPLICABLE": 20
+      },
+      "generation_states": {
+        "COMPLETED": 20
+      },
+      "metrics": {
+        "Completion": {
+          "denominator": 20,
+          "numerator": 20,
+          "status": "VALID",
+          "unit": "records",
+          "value": 1.0
+        },
+        "ContradictionRate": {
+          "denominator": 21,
+          "numerator": 0,
+          "status": "VALID",
+          "unit": "facts",
+          "value": 0.0
+        },
+        "EligibilityCoverage": {
+          "denominator": 20,
+          "numerator": 20,
+          "status": "VALID",
+          "unit": "records",
+          "value": 1.0
+        },
+        "FactOutputCoverage": {
+          "denominator": 20,
+          "numerator": 16,
+          "status": "VALID",
+          "unit": "records",
+          "value": 0.8
+        },
+        "SupportedRate": {
+          "denominator": 21,
+          "numerator": 21,
+          "status": "VALID",
+          "unit": "facts",
+          "value": 1.0
+        },
+        "VerificationCoverage": {
+          "denominator": 214,
+          "numerator": 21,
+          "status": "VALID",
+          "unit": "facts",
+          "value": 0.09813084112149532
+        }
+      },
+      "native_references": {
+        "reason": "no_shared_native_citation_contract",
+        "status": "NOT_MEASURED"
+      },
+      "source_layers": {
+        "derived_input": {
+          "M": 6
+        },
+        "raw_observation": {
+          "M": 15
+        }
+      }
+    },
+    "1": {
+      "C": 0,
+      "M": 84,
+      "U": 240,
+      "applicable": 20,
+      "assigned": 20,
+      "completed": 20,
+      "eligibility_states": {
+        "APPLICABLE": 20
+      },
+      "generation_states": {
+        "COMPLETED": 20
+      },
+      "metrics": {
+        "Completion": {
+          "denominator": 20,
+          "numerator": 20,
+          "status": "VALID",
+          "unit": "records",
+          "value": 1.0
+        },
+        "ContradictionRate": {
+          "denominator": 84,
+          "numerator": 0,
+          "status": "VALID",
+          "unit": "facts",
+          "value": 0.0
+        },
+        "EligibilityCoverage": {
+          "denominator": 20,
+          "numerator": 20,
+          "status": "VALID",
+          "unit": "records",
+          "value": 1.0
+        },
+        "FactOutputCoverage": {
+          "denominator": 20,
+          "numerator": 16,
+          "status": "VALID",
+          "unit": "records",
+          "value": 0.8
+        },
+        "SupportedRate": {
+          "denominator": 84,
+          "numerator": 84,
+          "status": "VALID",
+          "unit": "facts",
+          "value": 1.0
+        },
+        "VerificationCoverage": {
+          "denominator": 324,
+          "numerator": 84,
+          "status": "VALID",
+          "unit": "facts",
+          "value": 0.25925925925925924
+        }
+      },
+      "native_references": {
+        "reason": "no_shared_native_citation_contract",
+        "status": "NOT_MEASURED"
+      },
+      "source_layers": {
+        "derived_input": {
+          "M": 54
+        },
+        "raw_observation": {
+          "M": 30
+        }
+      }
+    },
+    "2": {
+      "C": 0,
+      "M": 36,
+      "U": 197,
+      "applicable": 20,
+      "assigned": 20,
+      "completed": 20,
+      "eligibility_states": {
+        "APPLICABLE": 20
+      },
+      "generation_states": {
+        "COMPLETED": 20
+      },
+      "metrics": {
+        "Completion": {
+          "denominator": 20,
+          "numerator": 20,
+          "status": "VALID",
+          "unit": "records",
+          "value": 1.0
+        },
+        "ContradictionRate": {
+          "denominator": 36,
+          "numerator": 0,
+          "status": "VALID",
+          "unit": "facts",
+          "value": 0.0
+        },
+        "EligibilityCoverage": {
+          "denominator": 20,
+          "numerator": 20,
+          "status": "VALID",
+          "unit": "records",
+          "value": 1.0
+        },
+        "FactOutputCoverage": {
+          "denominator": 20,
+          "numerator": 17,
+          "status": "VALID",
+          "unit": "records",
+          "value": 0.85
+        },
+        "SupportedRate": {
+          "denominator": 36,
+          "numerator": 36,
+          "status": "VALID",
+          "unit": "facts",
+          "value": 1.0
+        },
+        "VerificationCoverage": {
+          "denominator": 233,
+          "numerator": 36,
+          "status": "VALID",
+          "unit": "facts",
+          "value": 0.15450643776824036
+        }
+      },
+      "native_references": {
+        "reason": "no_shared_native_citation_contract",
+        "status": "NOT_MEASURED"
+      },
+      "source_layers": {
+        "derived_input": {
+          "M": 27
+        },
+        "raw_observation": {
+          "M": 9
+        }
+      }
+    },
+    "3": {
+      "C": 0,
+      "M": 84,
+      "U": 217,
+      "applicable": 20,
+      "assigned": 20,
+      "completed": 20,
+      "eligibility_states": {
+        "APPLICABLE": 20
+      },
+      "generation_states": {
+        "COMPLETED": 20
+      },
+      "metrics": {
+        "Completion": {
+          "denominator": 20,
+          "numerator": 20,
+          "status": "VALID",
+          "unit": "records",
+          "value": 1.0
+        },
+        "ContradictionRate": {
+          "denominator": 84,
+          "numerator": 0,
+          "status": "VALID",
+          "unit": "facts",
+          "value": 0.0
+        },
+        "EligibilityCoverage": {
+          "denominator": 20,
+          "numerator": 20,
+          "status": "VALID",
+          "unit": "records",
+          "value": 1.0
+        },
+        "FactOutputCoverage": {
+          "denominator": 20,
+          "numerator": 16,
+          "status": "VALID",
+          "unit": "records",
+          "value": 0.8
+        },
+        "SupportedRate": {
+          "denominator": 84,
+          "numerator": 84,
+          "status": "VALID",
+          "unit": "facts",
+          "value": 1.0
+        },
+        "VerificationCoverage": {
+          "denominator": 301,
+          "numerator": 84,
+          "status": "VALID",
+          "unit": "facts",
+          "value": 0.27906976744186046
+        }
+      },
+      "native_references": {
+        "reason": "no_shared_native_citation_contract",
+        "status": "NOT_MEASURED"
+      },
+      "source_layers": {
+        "derived_input": {
+          "M": 33
+        },
+        "raw_observation": {
+          "M": 51
+        }
+      }
+    },
+    "4": {
+      "C": 0,
+      "M": 18,
+      "U": 218,
+      "applicable": 20,
+      "assigned": 20,
+      "completed": 20,
+      "eligibility_states": {
+        "APPLICABLE": 20
+      },
+      "generation_states": {
+        "COMPLETED": 20
+      },
+      "metrics": {
+        "Completion": {
+          "denominator": 20,
+          "numerator": 20,
+          "status": "VALID",
+          "unit": "records",
+          "value": 1.0
+        },
+        "ContradictionRate": {
+          "denominator": 18,
+          "numerator": 0,
+          "status": "VALID",
+          "unit": "facts",
+          "value": 0.0
+        },
+        "EligibilityCoverage": {
+          "denominator": 20,
+          "numerator": 20,
+          "status": "VALID",
+          "unit": "records",
+          "value": 1.0
+        },
+        "FactOutputCoverage": {
+          "denominator": 20,
+          "numerator": 16,
+          "status": "VALID",
+          "unit": "records",
+          "value": 0.8
+        },
+        "SupportedRate": {
+          "denominator": 18,
+          "numerator": 18,
+          "status": "VALID",
+          "unit": "facts",
+          "value": 1.0
+        },
+        "VerificationCoverage": {
+          "denominator": 236,
+          "numerator": 18,
+          "status": "VALID",
+          "unit": "facts",
+          "value": 0.07627118644067797
+        }
+      },
+      "native_references": {
+        "reason": "no_shared_native_citation_contract",
+        "status": "NOT_MEASURED"
+      },
+      "source_layers": {
+        "derived_input": {
+          "M": 18
+        },
+        "raw_observation": {}
+      }
+    }
+  },
+  "generation_states": {
+    "COMPLETED": 100
+  },
+  "macro_episode": {
+    "Completion": {
+      "denominator": 5,
+      "invalid_episodes": [],
+      "numerator": 5.0,
+      "status": "VALID",
+      "unit": "episodes",
+      "value": 1.0
+    },
+    "ContradictionRate": {
+      "denominator": 5,
+      "invalid_episodes": [],
+      "numerator": 0.0,
+      "status": "VALID",
+      "unit": "episodes",
+      "value": 0.0
+    },
+    "EligibilityCoverage": {
+      "denominator": 5,
+      "invalid_episodes": [],
+      "numerator": 5.0,
+      "status": "VALID",
+      "unit": "episodes",
+      "value": 1.0
+    },
+    "FactOutputCoverage": {
+      "denominator": 5,
+      "invalid_episodes": [],
+      "numerator": 4.05,
+      "status": "VALID",
+      "unit": "episodes",
+      "value": 0.8099999999999999
+    },
+    "SupportedRate": {
+      "denominator": 5,
+      "invalid_episodes": [],
+      "numerator": 5.0,
+      "status": "VALID",
+      "unit": "episodes",
+      "value": 1.0
+    },
+    "VerificationCoverage": {
+      "denominator": 5,
+      "invalid_episodes": [],
+      "numerator": 0.8672374920315333,
+      "status": "VALID",
+      "unit": "episodes",
+      "value": 0.17344749840630666
+    }
+  },
+  "metrics": {
+    "Completion": {
+      "denominator": 100,
+      "numerator": 100,
+      "status": "VALID",
+      "unit": "records",
+      "value": 1.0
+    },
+    "ContradictionRate": {
+      "denominator": 243,
+      "numerator": 0,
+      "status": "VALID",
+      "unit": "facts",
+      "value": 0.0
+    },
+    "EligibilityCoverage": {
+      "denominator": 100,
+      "numerator": 100,
+      "status": "VALID",
+      "unit": "records",
+      "value": 1.0
+    },
+    "FactOutputCoverage": {
+      "denominator": 100,
+      "numerator": 81,
+      "status": "VALID",
+      "unit": "records",
+      "value": 0.81
+    },
+    "SupportedRate": {
+      "denominator": 243,
+      "numerator": 243,
+      "status": "VALID",
+      "unit": "facts",
+      "value": 1.0
+    },
+    "VerificationCoverage": {
+      "denominator": 1308,
+      "numerator": 243,
+      "status": "VALID",
+      "unit": "facts",
+      "value": 0.18577981651376146
+    }
+  },
+  "native_references": {
+    "reason": "no_shared_native_citation_contract",
+    "status": "NOT_MEASURED"
+  },
+  "source_layers": {
+    "derived_input": {
+      "M": 138
+    },
+    "raw_observation": {
+      "M": 105
+    }
+  }
+}

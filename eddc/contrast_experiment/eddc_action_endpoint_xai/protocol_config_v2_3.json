@@ -1,0 +1,31 @@
+{
+  "schema_version": "eddc-action-endpoint-xai-config-v2.3",
+  "protocol_version": "eddc-action-endpoint-xai-protocol-v2.3",
+  "experiment_track": "posthoc_action_endpoint_exploratory",
+  "reference_rule": "accepted-explicit-reference-subset-v2.2",
+  "endpoint_rule": "verified-final-action-endpoint-v2.3",
+  "historical_protocol_status": "POST_HOC_AFTER_V2_2_FAILURE",
+  "online_config": "eddc/configs/deepseek_api_v1_2_1.yml",
+  "credential_env": "OPENAI_API_KEY",
+  "allowed_credential_file": "~/.config/eddc/deepseek_api_key",
+  "random_controls": 3,
+  "unperturbed_controls": 2,
+  "schema_max_attempts": 2,
+  "transport_max_attempts_per_schema": 2,
+  "sdk_max_retries": 0,
+  "connection_circuit_breaker": 3,
+  "preflight_max_api_attempts_per_version": 2,
+  "preflight_completion_tokens": 64,
+  "max_implementation_versions": 2,
+  "cumulative_preflight_api_attempts": 4,
+  "cumulative_smoke_api_attempts": 240,
+  "cumulative_smoke_tokens": 10000000,
+  "cumulative_exploratory_api_attempts": 6000,
+  "cumulative_exploratory_tokens": 10000000,
+  "disposition_exception": [
+    "preserve_original",
+    "original_approved"
+  ],
+  "effect_endpoint": "complete_normalized_final_action",
+  "formal_allowed": false
+}

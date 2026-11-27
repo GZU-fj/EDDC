@@ -1,0 +1,9 @@
+﻿method,component,total,mean,n
+EDDC,action_cost,-783,-78.3,10
+EDDC,red_impact_success,-806,-80.6,10
+EDDC,green_local_work_failure,-199,-19.9,10
+EDDC,green_access_service_failure,-58,-5.8,10
+DRL,action_cost,-813,-81.3,10
+DRL,red_impact_success,-877,-87.7,10
+DRL,green_local_work_failure,-334,-33.4,10
+DRL,green_access_service_failure,-216,-21.6,10

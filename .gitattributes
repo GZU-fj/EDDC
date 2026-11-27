@@ -1,0 +1,2 @@
+# Keep snapshot, scientific data and manifest bytes identical on every checkout.
+* -text

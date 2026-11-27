@@ -1,0 +1,157 @@
+version: "1.0"
+environment: "CAGE-4"
+description: >
+  Environment-provided action semantics for the CAGE-4 EDDC adapter.
+  EDDC consumes these semantics as configurable decision constraints; the
+  method does not hard-code CAGE-4 action risk rules.
+actions:
+  Analyse:
+    category: diagnostic
+    target_scope: host
+    disruptiveness: low
+    reversibility: high
+    collateral_risk: low
+    evidence_requirement: low
+    default_risk_tier: low
+    safer_alternatives: []
+    explanation_policy: >
+      Explain Analyse as a low-risk evidence-gathering action for a specific
+      host. It is appropriate when target evidence is weak or incomplete.
+
+  Monitor:
+    category: diagnostic
+    target_scope: none
+    disruptiveness: very_low
+    reversibility: high
+    collateral_risk: very_low
+    evidence_requirement: none
+    default_risk_tier: low
+    safer_alternatives: []
+    explanation_policy: >
+      Explain Monitor as a controller-level observation or technical
+      fail-closed fallback when an EDDC stage cannot produce a valid result.
+
+  DeployDecoy:
+    category: deception_observation
+    target_scope: host
+    disruptiveness: low_to_medium
+    reversibility: high
+    collateral_risk: low_to_medium
+    evidence_requirement: low_to_moderate
+    default_risk_tier: low_medium
+    safer_alternatives:
+      - Analyse
+    explanation_policy: >
+      Explain DeployDecoy as a deception or observation action that can preserve
+      defensive intent with lower disruption than remediation.
+
+  Remove:
+    category: remediation
+    target_scope: host
+    disruptiveness: medium_high
+    reversibility: medium
+    collateral_risk: medium
+    evidence_requirement: moderate_to_high
+    default_risk_tier: medium_high
+    safer_alternatives:
+      - Analyse
+      - DeployDecoy
+    environment_effect:
+      mechanism: suspicious_process_remediation
+      host_isolation: false
+      host_reimage: false
+      host_shutdown: false
+      duration_ticks: 3
+      direct_cost: 0
+    explanation_policy: >
+      Explain Remove as remediation of suspicious user-level processes on the
+      target host. It does not isolate or disconnect the host, remove it from the
+      network, or reimage it. It needs moderate-to-strong target evidence. The
+      separate remove_policy_retarget mode is a policy-supported low-evidence
+      exception, not attack evidence, and requires strict type/target support,
+      selected-target impact, and raw audit approval.
+
+  Restore:
+    category: remediation
+    target_scope: host
+    disruptiveness: high
+    reversibility: limited
+    collateral_risk: high
+    evidence_requirement: strong
+    default_risk_tier: high
+    safer_alternatives:
+      - Remove
+      - Analyse
+      - DeployDecoy
+    environment_effect:
+      mechanism: full_host_reimage
+      host_reimage: true
+      downtime_expected: true
+      duration_ticks: 5
+      direct_cost: -1
+    explanation_policy: >
+      Explain Restore as a full host reimage with expected downtime, duration 5
+      ticks, and direct cost -1 in CAGE-4. It requires strong target evidence and
+      should consider safer alternatives when evidence is incomplete.
+
+  BlockTrafficZone:
+    category: network_control
+    target_scope: subnet
+    disruptiveness: low_to_medium
+    reversibility: high
+    collateral_risk: medium
+    evidence_requirement: low
+    default_risk_tier: medium
+    safer_alternatives:
+      - Analyse
+      - DeployDecoy
+    explanation_policy: >
+      Explain BlockTrafficZone as reversible subnet-level containment. Approve
+      a valid grounded route by default; reject or revise only when current-agent
+      evidence shows that blocking it would cause high or critical mission or
+      service disruption, or when the target is invalid or contradicted.
+
+  AllowTrafficZone:
+    category: network_control
+    target_scope: subnet
+    disruptiveness: low_to_medium
+    reversibility: high
+    collateral_risk: medium
+    evidence_requirement: low
+    default_risk_tier: medium
+    safer_alternatives:
+      - Analyse
+      - DeployDecoy
+    explanation_policy: >
+      Explain AllowTrafficZone as reversible subnet-level traffic restoration.
+      Approve a valid grounded route by default; reject or revise only when
+      current-agent evidence confirms that allowing it would expose an active
+      command-and-control, lateral-movement, or ongoing intrusion path, or when
+      the target is invalid or contradicted. Missing positive evidence that a
+      previous block is no longer needed is not by itself a rejection reason.
+
+  Sleep:
+    category: no_operation
+    target_scope: none
+    disruptiveness: none
+    reversibility: high
+    collateral_risk: very_low
+    evidence_requirement: none
+    default_risk_tier: none
+    safer_alternatives: []
+    explanation_policy: >
+      Explain Sleep as an explicit no-operation action with no direct defensive
+      effect.
+
+  NoOp:
+    category: no_operation
+    target_scope: none
+    disruptiveness: none
+    reversibility: high
+    collateral_risk: very_low
+    evidence_requirement: none
+    default_risk_tier: none
+    safer_alternatives: []
+    explanation_policy: >
+      Explain NoOp as an explicit no-operation action with no direct defensive
+      effect.

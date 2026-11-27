@@ -1,0 +1,11 @@
+# Known limitations
+
+1. The original full repository commit was not recorded for every historical run. Some early Castro launcher and backend files for GPT-5.6-Luna and GPT-5.5 could not be recovered at their historical hashes. The later author artifact is identified by commit. The public excerpt excludes its integrated evaluation runtime.
+2. Some offline batches recorded runtime hashes different from the retained backends, native adapters, scorer and runner. The public saved records support independent recalculation. Exact regeneration of every historical response remains unverified.
+3. The full experiment environment and live model services have not been validated from a fresh installation. Repository tests include earlier fixtures and environment-dependent failures. The validation in the README concerns saved-data analysis.
+4. The public data include the explanation excerpts and simulated facts needed for analysis. Full request histories, raw account or service metadata and weight binaries are excluded. Five source weights can be identified independently by hash.
+5. The numerical figures can be redrawn. Their layout may differ from the manuscript figures. The original framework illustration has no verified drawing source in this release.
+6. The eight online groups have 10, 10, 2, 2, 3, 3, 3 and 3 episodes. Model families and control roles differ across groups. Cross-group estimates are descriptive. The offline analysis reuses saved verification labels and the previously selected 100 records.
+7. The fixed upstream KEEP source differs from the historical integration in its imports, shared-environment graph wrapper and observation handling. The five upstream weights match the historical hashes. New online runs require a separate implementation and validation of the [runtime interfaces](REPRODUCIBILITY.md).
+
+Two retained development tests in `test_remove_shadow.py` failed in both the preceding English edition and the edition that removed KEEP under Python 3.8.8: `test_baseline_and_delta_reconstruct_persistent_tracker_state` and `test_retarget_requires_same_target_and_trusted_type_support`. The public saved-data recomputation and all four figure comparisons passed.

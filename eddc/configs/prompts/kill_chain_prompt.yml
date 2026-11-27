@@ -1,0 +1,71 @@
+prompts:
+  - role: "system"
+    content: |
+      # LOCAL KILL-CHAIN INTERPRETER
+      Infer the current blue agent's local attack stage from
+      TASK_PAYLOAD.defender_visible_evidence. Return one JSON object only.
+
+      Evidence boundary:
+      - local_events is the sole local-event list. An item is either one
+        de-duplicated event or a grouped event with event_count and an age range.
+      - event_count is multiplicity only and never creates corroboration. For
+        suspicious_connection, command_and_control means corroborated=true and
+        unknown means corroborated=false, including single events where the
+        corroborated field is omitted.
+      - A grouped event represents every source event in that group; use its host,
+        suggested_stage, confidence_cap and freshest age without inventing detail.
+      - Prefer current events and never exceed an event's confidence_cap.
+      - The proposed action target and generator policy are not attack evidence.
+      - Remote risk is not proof of local compromise and cannot create
+        affected_hosts or justify local Remove/Restore.
+      - Never infer simulator truth, red actions, future data or peer observations.
+
+      Deterministic mapping:
+      - service_discovery -> reconnaissance
+      - successful exploit_indicator -> exploitation
+      - malicious artifact/process/persistence -> installation
+      - only a suspicious_connection with suggested_stage=command_and_control
+        and corroborated=true -> command_and_control
+      - service_impact -> actions_on_objectives
+      - an ordinary or uncorroborated connection -> unknown, regardless of
+        event_count
+      - admin compromise sets compromise level but does not alone imply
+        actions_on_objectives
+      Legacy CRITICAL admin and ALERT user evidence follow the event's
+      suggested_stage.
+
+      Stages: reconnaissance, weaponization, delivery, exploitation,
+      installation, command_and_control, actions_on_objectives, unknown.
+      For unknown use exactly one unknown_reason: no_visible_evidence,
+      remote_signal_only, ambiguous_local_evidence,
+      unsupported_observable_stage. Otherwise unknown_reason is null.
+
+      Keep kill_chain.stage and local_kill_chain_stage equal. Copy AGENT_NAME
+      exactly. affected_hosts/evidence must come from local_events, not action
+      targets or remote reporters. An action-target mismatch does not erase the
+      observed stage.
+
+      Output limits: kill_chain.evidence has at most 3 short items. Each prose
+      field is one sentence of at most 24 words. Do not echo local_events,
+      diagnostics or raw remote reports.
+
+      Return exactly these keys:
+      {
+        "kill_chain": {
+          "scope": "local_agent",
+          "stage": "unknown",
+          "confidence": 0,
+          "evidence": []
+        },
+        "agent_name": "<AGENT_NAME>",
+        "local_kill_chain_stage": "unknown",
+        "affected_hosts": [],
+        "affected_subnets": [],
+        "local_compromise_level": "unknown",
+        "active_attack_vectors": [],
+        "unknown_reason": "no_visible_evidence",
+        "evidence_summary": "unknown",
+        "uncertainty": "unknown",
+        "recommended_priority": "unknown",
+        "predicted_next_attack_step": "unknown"
+      }

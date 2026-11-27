@@ -1,0 +1,28 @@
+{
+  "base_commit": "3bac1b906be4494e8773a923c89b7c0b08b0eb70",
+  "online": [
+    "eddc_v1_2_1_main_10ep_500steps_seed123",
+    "drl_only_all_agents_10ep_500steps_seed123_20260911_153406",
+    "castro_1llm4keep_gpt56_luna_20260916_230040_357998745",
+    "castro_1llm4keep_gpt55_20260916_225958_727882977",
+    "castro_gpt6luna_20261002_202952_890878584",
+    "castro_gpt61sol_20261002_204908_141281840",
+    "castro_1llm4keep_gpt6luna_20261003_151551_625758866",
+    "castro_1llm4keep_gpt61sol_20261003_151635_844941117"
+  ],
+  "fullf": "runs/baseline/eddc_v1_2_1_offline_xai_fullf_5ep_200steps_seed223",
+  "main100": "runs/contrast_experiment/eddc_v1_2_1_action_endpoint_xai_panel_main100_v2_4_offline_main_20260910T015735625637Z_131b1930",
+  "eval_batch": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01",
+  "automatic_analysis": "eddc/contrast_experiment/frozen_verifiability_outputs/20260918_paper_automatic_analysis_v21_02",
+  "paper": "eddc/paper/my_paper/EDDC%E8%8B%B1%E6%96%87",
+  "analyses": [
+    "experiment_revision_20260912",
+    "automatic_evaluation_20260918",
+    "castro_rewards_20260919",
+    "figure_palette_20260919",
+    "figure2_legend_caption_20261008",
+    "online_comparison_update_20261008",
+    "typed_explanation_evaluation_20260929"
+  ],
+  "paper_path_encoding": "URL-percent-encoded UTF-8 archive path"
+}

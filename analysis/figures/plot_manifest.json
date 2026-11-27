@@ -1,0 +1,14 @@
+{
+  "status": "EXPORTED",
+  "input_sha256": {
+    "cumulative_rewards.csv": "f15691a184966956eedf20edf6342e77e758d8b4df6217a8ce82bdb110888ded",
+    "action_distribution.csv": "134d9111babc4407964fe43ebc601691698b37b75f0b1490cedca3a3b2f8c2df",
+    "repair_funnel.csv": "a8df95f54a1aad5c1485f97732dfd3c59359be86012ac9ab94deb8013e079b3b",
+    "offline_consistency.csv": "3bf8c005d53135ebd9a45a0e230c44f9c3c429114a3dabfe1786818781b41d67",
+    "offline_by_episode.csv": "9d1ea6b12a2c65878276774fe9277b50437d3c67749b815b16a0b4e7a5b8ae36"
+  },
+  "kind": "New CSV-based numerical reconstructions; not pixel-identical manuscript originals",
+  "uncertainty": "Dynamic curve bands: sample SD across episodes; action percentages: unweighted episode means, descriptive; count charts: census of saved records",
+  "alignment": "Single plot-area figures; comparable multi-panel alignment not applicable",
+  "panel_count": 1
+}

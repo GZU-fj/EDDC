@@ -1,0 +1,11 @@
+{
+  "version": "accepted-explicit-reference-subset-v2.2",
+  "explicit_stage_paths": {"kill_chain": ["/kill_chain/evidence", "/affected_hosts"]},
+  "explicit_id_keys": ["evidence_id", "evidence_unit_id", "evidence_unit_ids"],
+  "general_text_keys": ["rationale", "reasoning", "reason", "decision_basis", "evidence_summary", "explanation_text"],
+  "action_context_keys": ["action", "action_analysis", "selected_action", "recommended_action", "original_action", "replacement_action", "candidates", "retarget_candidate_impacts", "strategy", "generator_support"],
+  "default_role": "OTHER_RETAINED_NOT_EVIDENCE",
+  "general_text_policy": "Exact entity mentions are descriptive only; never included in deletion sets.",
+  "unresolved_policy": "Any explicit unresolved or conflicting reference excludes the entire record from subset eligibility.",
+  "original_native_gate": "UNCHANGED"
+}

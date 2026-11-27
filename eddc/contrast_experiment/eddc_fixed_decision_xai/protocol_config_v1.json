@@ -1,0 +1,46 @@
+{
+  "schema_version": "eddc-fixed-decision-xai-config-v1",
+  "method_version": "eddc-canonical-v1.2.1",
+  "online_config": "eddc/configs/deepseek_api_v1_2_1.yml",
+  "posthoc_prompt": "eddc/contrast_experiment/eddc_fixed_decision_xai/posthoc_prompt_v1.json",
+  "posthoc_backend": {
+    "api_key_env": "OPENAI_API_KEY",
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-v4-flash",
+    "temperature": 0.0,
+    "max_tokens": 2048,
+    "response_format": {"type": "json_object"},
+    "max_retries": 0
+  },
+  "lime": {
+    "formal_train_masks": 128,
+    "formal_test_masks": 32,
+    "formal_f_repeats_per_mask": 3,
+    "smoke_train_masks": 16,
+    "smoke_test_masks": 4,
+    "smoke_f_repeats_per_mask": 2,
+    "kernel_width": 0.25,
+    "label": "historical_y_retained"
+  },
+  "lime_supplement_pilot": {
+    "main_records_per_episode": 5,
+    "intensive_records_per_episode": 1,
+    "train_masks": "feature_count_plus_one",
+    "test_masks": 1,
+    "f_repeats_per_mask": 2,
+    "selection_salt": "eddc-lime-supplement-pilot-v1"
+  },
+  "cost_estimate": {
+    "pricing_snapshot_date": "2026-09-07",
+    "pricing_source": "https://api-docs.deepseek.com/quick_start/pricing",
+    "exchange_rate_snapshot_date": "2026-09-04",
+    "usd_to_cny": 6.7787,
+    "daily_hours": {"offpeak": 17, "peak": 7},
+    "deepseek_v4_flash": {
+      "offpeak_usd_per_million": {"input_cache_hit": 0.007, "input_cache_miss": 0.22, "output": 0.66},
+      "peak_usd_per_million": {"input_cache_hit": 0.014, "input_cache_miss": 0.44, "output": 1.32}
+    }
+  },
+  "prompt_utf8_byte_limit": 524288,
+  "message_framing_token_allowance": 1024
+}

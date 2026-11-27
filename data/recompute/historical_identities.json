@@ -1,0 +1,12 @@
+{
+  "panel_manifest_digest": "92396722610f62c61b492775f0ba3e29e0f2fc8b1b775b4fde1a7101257e89da",
+  "source_input_sha256": "14d7e870ec7a2d567a8b98a15ce1212d3f46e9d5020d91e74b87dc85fe449c9e",
+  "run_manifests": {
+    "bentham": "9de2bf1e837ec4a0c6b869f4f3fd559936105de26fb84af73c7cd741884f7d13",
+    "rule_constraint": "7bdc8d2c06e0d18a3a32d7460469211dadc740295278f3ec11469a531a350be6",
+    "ruleshield_dt": "80155414a92dc8989d3bcc05807f9746b72c694a80a92e242345d94225981827",
+    "policy_input_cf": "a6fcbbcc25d8916001e628e9f2c3f52934c938dbe9f383d8e1c3bdec3d217e95",
+    "eddc": "45cc57891ce6e1b6087cffafd839fd8313520d7600f5d5d1ed9c29524b7b4697"
+  },
+  "note": "Historical hashes identify archived records. Public file hashes are in manifest.json."
+}

@@ -1,0 +1,333 @@
+[
+  {
+    "path": "runs/baseline/eddc_v1_2_1_main_10ep_500steps_seed123/episodes.jsonl",
+    "source_path": "runs/baseline/eddc_v1_2_1_main_10ep_500steps_seed123/episodes.jsonl",
+    "source_sha256": "0445e70db64c06decabd006351d4e63f43ca10f0a5e7aa72ba8a56cd309483be",
+    "transformation": "Field projection; all rows and numerical values retained"
+  },
+  {
+    "path": "runs/baseline/eddc_v1_2_1_main_10ep_500steps_seed123/reward_components.jsonl",
+    "source_path": "runs/baseline/eddc_v1_2_1_main_10ep_500steps_seed123/reward_components.jsonl",
+    "source_sha256": "5b3b971e3b706bc7458262600c657b52399a87742f21ae0b63600634156ecd91",
+    "transformation": "Field projection; all rows and numerical values retained"
+  },
+  {
+    "path": "runs/baseline/eddc_v1_2_1_main_10ep_500steps_seed123/action_execution_trace.jsonl",
+    "source_path": "runs/baseline/eddc_v1_2_1_main_10ep_500steps_seed123/action_execution_trace.jsonl",
+    "source_sha256": "0e4084c00d1ed03f2ac5d2d4f7ce7723469f86b466b3ae0acb17163b24449d99",
+    "transformation": "Field projection; all rows and numerical values retained"
+  },
+  {
+    "path": "runs/baseline/drl_only_all_agents_10ep_500steps_seed123_20260911_153406/episodes.jsonl",
+    "source_path": "runs/baseline/drl_only_all_agents_10ep_500steps_seed123_20260911_153406/episodes.jsonl",
+    "source_sha256": "270c647d7ec845f5b47d5e12c1d2d7f36892d1995ee670cc9672d884552c3f1c",
+    "transformation": "Field projection; all rows and numerical values retained"
+  },
+  {
+    "path": "runs/baseline/drl_only_all_agents_10ep_500steps_seed123_20260911_153406/reward_components.jsonl",
+    "source_path": "runs/baseline/drl_only_all_agents_10ep_500steps_seed123_20260911_153406/reward_components.jsonl",
+    "source_sha256": "bfabac879da8b8ee742b64f0b27454dd0ce8bf4e114189789392589c33d39747",
+    "transformation": "Field projection; all rows and numerical values retained"
+  },
+  {
+    "path": "runs/baseline/drl_only_all_agents_10ep_500steps_seed123_20260911_153406/action_execution_trace.jsonl",
+    "source_path": "runs/baseline/drl_only_all_agents_10ep_500steps_seed123_20260911_153406/action_execution_trace.jsonl",
+    "source_sha256": "811784663ed545a5b1dda340c4bbf03deb7d772052be0997d9732248cafa43cd",
+    "transformation": "Field projection; all rows and numerical values retained"
+  },
+  {
+    "path": "runs/baseline/castro_1llm4keep_gpt56_luna_20260916_230040_357998745/results/episodes.jsonl",
+    "source_path": "runs/baseline/castro_1llm4keep_gpt56_luna_20260916_230040_357998745/results/episodes.jsonl",
+    "source_sha256": "98b84c47cc270ec07f96a8ab8463f0140fce2c04cb00e9b16b812313aeb595e0",
+    "transformation": "Field projection; all rows and numerical values retained"
+  },
+  {
+    "path": "runs/baseline/castro_1llm4keep_gpt56_luna_20260916_230040_357998745/results/step_rewards.jsonl",
+    "source_path": "runs/baseline/castro_1llm4keep_gpt56_luna_20260916_230040_357998745/results/step_rewards.jsonl",
+    "source_sha256": "9a9c44ac27f64b2fde7bfca22602a96f9fb7fd2f22307be457a93e3e01058ee0",
+    "transformation": "Field projection; all rows and numerical values retained"
+  },
+  {
+    "path": "runs/baseline/castro_1llm4keep_gpt56_luna_20260916_230040_357998745/results/action_execution_trace.jsonl",
+    "source_path": "runs/baseline/castro_1llm4keep_gpt56_luna_20260916_230040_357998745/results/action_execution_trace.jsonl",
+    "source_sha256": "58f75fb3e9fbd929f5fb53983e4f7d2405c2c281f98f97b3df830176cf157ff7",
+    "transformation": "Field projection; all rows and numerical values retained"
+  },
+  {
+    "path": "runs/baseline/castro_1llm4keep_gpt55_20260916_225958_727882977/results/episodes.jsonl",
+    "source_path": "runs/baseline/castro_1llm4keep_gpt55_20260916_225958_727882977/results/episodes.jsonl",
+    "source_sha256": "89b633d3bc5043689571728d58c7913e39346d1d57665346a1b1644565f93add",
+    "transformation": "Field projection; all rows and numerical values retained"
+  },
+  {
+    "path": "runs/baseline/castro_1llm4keep_gpt55_20260916_225958_727882977/results/step_rewards.jsonl",
+    "source_path": "runs/baseline/castro_1llm4keep_gpt55_20260916_225958_727882977/results/step_rewards.jsonl",
+    "source_sha256": "e1954d0ffcb1a874f8a67a2f2dfe13538cf24f9c6d63c0d9fc4adf47c49e8bd5",
+    "transformation": "Field projection; all rows and numerical values retained"
+  },
+  {
+    "path": "runs/baseline/castro_1llm4keep_gpt55_20260916_225958_727882977/results/action_execution_trace.jsonl",
+    "source_path": "runs/baseline/castro_1llm4keep_gpt55_20260916_225958_727882977/results/action_execution_trace.jsonl",
+    "source_sha256": "770c3146e54b2b2e51b87b937c8bf1f8f88e840f168c443ce1fc064bd161f0cc",
+    "transformation": "Field projection; all rows and numerical values retained"
+  },
+  {
+    "path": "runs/baseline/castro_gpt6luna_20261002_202952_890878584/results/episodes.jsonl",
+    "source_path": "runs/baseline/castro_gpt6luna_20261002_202952_890878584/results/episodes.jsonl",
+    "source_sha256": "c59a7d3b785b06294495df9ef16185452c7d0a5d2e7c421f493ca38e469f521e",
+    "transformation": "Field projection; all rows and numerical values retained"
+  },
+  {
+    "path": "runs/baseline/castro_gpt6luna_20261002_202952_890878584/results/step_rewards.jsonl",
+    "source_path": "runs/baseline/castro_gpt6luna_20261002_202952_890878584/results/step_rewards.jsonl",
+    "source_sha256": "08684c161dd88cc428c0983fa0a959c0ab515db2ec8dfc8c125258142db6e11b",
+    "transformation": "Field projection; all rows and numerical values retained"
+  },
+  {
+    "path": "runs/baseline/castro_gpt6luna_20261002_202952_890878584/results/action_execution_trace.jsonl",
+    "source_path": "runs/baseline/castro_gpt6luna_20261002_202952_890878584/results/action_execution_trace.jsonl",
+    "source_sha256": "aa6e32d89bb577e7760fb9e47e1800cdb8189f4e1accc4d465a10ad9ef7e770f",
+    "transformation": "Field projection; all rows and numerical values retained"
+  },
+  {
+    "path": "runs/baseline/castro_gpt61sol_20261002_204908_141281840/results/episodes.jsonl",
+    "source_path": "runs/baseline/castro_gpt61sol_20261002_204908_141281840/results/episodes.jsonl",
+    "source_sha256": "842ee25f2d1a9ceb8d807dc535fa37650e4c97bb03485843da2394e3e0be17a3",
+    "transformation": "Field projection; all rows and numerical values retained"
+  },
+  {
+    "path": "runs/baseline/castro_gpt61sol_20261002_204908_141281840/results/step_rewards.jsonl",
+    "source_path": "runs/baseline/castro_gpt61sol_20261002_204908_141281840/results/step_rewards.jsonl",
+    "source_sha256": "21131d514cc09a5ccaea53a2b7cd932f27cd7458e01f14713b2a66be75c8dafe",
+    "transformation": "Field projection; all rows and numerical values retained"
+  },
+  {
+    "path": "runs/baseline/castro_gpt61sol_20261002_204908_141281840/results/action_execution_trace.jsonl",
+    "source_path": "runs/baseline/castro_gpt61sol_20261002_204908_141281840/results/action_execution_trace.jsonl",
+    "source_sha256": "e3ddbc1e6e741a19436c86928915cf4b788dd7360e58182eaac161ac3b6ec8cf",
+    "transformation": "Field projection; all rows and numerical values retained"
+  },
+  {
+    "path": "runs/baseline/castro_1llm4keep_gpt6luna_20261003_151551_625758866/results/episodes.jsonl",
+    "source_path": "runs/baseline/castro_1llm4keep_gpt6luna_20261003_151551_625758866/results/episodes.jsonl",
+    "source_sha256": "d63e592303fb4314949b87655bc36532bb79101d78807b6480036f3ae744804b",
+    "transformation": "Field projection; all rows and numerical values retained"
+  },
+  {
+    "path": "runs/baseline/castro_1llm4keep_gpt6luna_20261003_151551_625758866/results/step_rewards.jsonl",
+    "source_path": "runs/baseline/castro_1llm4keep_gpt6luna_20261003_151551_625758866/results/step_rewards.jsonl",
+    "source_sha256": "7d84d24dbc61241492eb55e322fc7eefa02d4d9eeb615ef9b8582ca920472876",
+    "transformation": "Field projection; all rows and numerical values retained"
+  },
+  {
+    "path": "runs/baseline/castro_1llm4keep_gpt6luna_20261003_151551_625758866/results/action_execution_trace.jsonl",
+    "source_path": "runs/baseline/castro_1llm4keep_gpt6luna_20261003_151551_625758866/results/action_execution_trace.jsonl",
+    "source_sha256": "be96bdc2038057a093bd38948178643029570eeb4806db6b4a3554f190827928",
+    "transformation": "Field projection; all rows and numerical values retained"
+  },
+  {
+    "path": "runs/baseline/castro_1llm4keep_gpt61sol_20261003_151635_844941117/results/episodes.jsonl",
+    "source_path": "runs/baseline/castro_1llm4keep_gpt61sol_20261003_151635_844941117/results/episodes.jsonl",
+    "source_sha256": "11c7fc638a827462159742a151be795b522f43c065c80ad64a24d992a41cda4f",
+    "transformation": "Field projection; all rows and numerical values retained"
+  },
+  {
+    "path": "runs/baseline/castro_1llm4keep_gpt61sol_20261003_151635_844941117/results/step_rewards.jsonl",
+    "source_path": "runs/baseline/castro_1llm4keep_gpt61sol_20261003_151635_844941117/results/step_rewards.jsonl",
+    "source_sha256": "0cbf8d1a194b28f99ad6a464cf767148176d6de327d07cf458cf8f8907e686ba",
+    "transformation": "Field projection; all rows and numerical values retained"
+  },
+  {
+    "path": "runs/baseline/castro_1llm4keep_gpt61sol_20261003_151635_844941117/results/action_execution_trace.jsonl",
+    "source_path": "runs/baseline/castro_1llm4keep_gpt61sol_20261003_151635_844941117/results/action_execution_trace.jsonl",
+    "source_sha256": "cd0a077809f384adbd91fbba5a4ff81a639adc55522236b35d58a01b4428cf76",
+    "transformation": "Field projection; all rows and numerical values retained"
+  },
+  {
+    "path": "runs/baseline/eddc_v1_2_1_main_10ep_500steps_seed123/llm_explanations.jsonl",
+    "source_path": "runs/baseline/eddc_v1_2_1_main_10ep_500steps_seed123/llm_explanations.jsonl",
+    "source_sha256": "d09c1fbac7ff32306e31d026673813f2f1f8272e72470053b150f8cf06dfa779",
+    "transformation": "Field projection; all rows and numerical values retained"
+  },
+  {
+    "path": "runs/contrast_experiment/eddc_v1_2_1_action_endpoint_xai_panel_main100_v2_4_offline_main_20260910T015735625637Z_131b1930/results.jsonl",
+    "source_path": "runs/contrast_experiment/eddc_v1_2_1_action_endpoint_xai_panel_main100_v2_4_offline_main_20260910T015735625637Z_131b1930/results.jsonl",
+    "source_sha256": "b331290455074dc7e7160dea06f592b8e456cd9fe6810860fb939cfc16dac808",
+    "transformation": "Canonical expected/observed views; all 100 rows"
+  },
+  {
+    "path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/panel/inputs.jsonl",
+    "source_path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/panel/inputs.jsonl",
+    "source_sha256": "83152db07ff525e4ce0f2b0d3506e8bead8061b5407329a945996bf530783093",
+    "transformation": "Exact copy; full input universe retained for split/tree identity"
+  },
+  {
+    "path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/panel/contexts.jsonl",
+    "source_path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/panel/contexts.jsonl",
+    "source_sha256": "051d2ff02728ac3a47840c6c0ed6a2070a5b8a1e1085395f610e5e3cb184cb5f",
+    "transformation": "Exact copy; full input universe retained for split/tree identity"
+  },
+  {
+    "path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/panel/assignment.json",
+    "source_path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/panel/assignment.json",
+    "source_sha256": "d7f5b575f4eadf60bd5f4eecdf80b567fa7fbd84de71fad4c0e8ba281d197281",
+    "transformation": "Exact copy; full input universe retained for split/tree identity"
+  },
+  {
+    "path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/panel/audit/sources.jsonl",
+    "source_path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/panel/audit/sources.jsonl",
+    "source_sha256": "467e93d1de6ec16c1341a5e6187c9f47e92ed6fe73951585dd88590111ef571d",
+    "transformation": "Private source paths replaced; historical identities retained"
+  },
+  {
+    "path": "runs/baseline/eddc_v1_2_1_offline_xai_fullf_5ep_200steps_seed223/frozen_f_inputs.jsonl",
+    "source_path": "runs/baseline/eddc_v1_2_1_offline_xai_fullf_5ep_200steps_seed223/frozen_f_inputs.jsonl",
+    "source_sha256": "14d7e870ec7a2d567a8b98a15ce1212d3f46e9d5020d91e74b87dc85fe449c9e",
+    "transformation": "100 evaluation inputs; private code paths replaced; public input hashes recomputed"
+  },
+  {
+    "path": "runs/baseline/eddc_v1_2_1_offline_xai_fullf_5ep_200steps_seed223/frozen_f_results.jsonl",
+    "source_path": "runs/baseline/eddc_v1_2_1_offline_xai_fullf_5ep_200steps_seed223/frozen_f_results.jsonl",
+    "source_sha256": "7c55b985ef99e5a4257d2bcbc53020abe21e153617d282565a6293155d29c30d",
+    "transformation": "Public projection of 100 saved EDDC outputs: retain capture identity, selected outcome, explanation fields and evidence positions; omit invocation traces, transport data and service identifiers. Recompute the public output hash."
+  },
+  {
+    "path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/panel/native/eddc.jsonl",
+    "source_path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/panel/native/eddc.jsonl",
+    "source_sha256": "764afee18cbe37c1a10d75deaf51d0e5336f822efa20c4eeb0aea81d827717ec",
+    "transformation": "Public projection of 100 saved EDDC outputs: retain capture identity, selected outcome, explanation fields and evidence positions; omit invocation traces, transport data and service identifiers. Recompute the public output hash."
+  },
+  {
+    "path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/raw_bentham_evaluation/run_manifest.json",
+    "source_path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/raw_bentham_evaluation/run_manifest.json",
+    "source_sha256": "d9a4d23edb828e7a33f247b2072013cc52c483dda5a04160ea52771256159496",
+    "transformation": "Historical assignment, hashes and tree; no private values"
+  },
+  {
+    "path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/raw_bentham_evaluation/raw/results.jsonl",
+    "source_path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/raw_bentham_evaluation/raw/results.jsonl",
+    "source_sha256": "019dfb1ffaa0cd28e1951e9b5c94db55ac1dfbc330044dcbc14199dc4ad46da0",
+    "transformation": "Project 400 probe replies to the recorded answer and optional visible justification. Retain the prompt digest, historical result_hash and choice mapping; recompute public_record_hash."
+  },
+  {
+    "path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/raw_rule_constraint/run_manifest.json",
+    "source_path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/raw_rule_constraint/run_manifest.json",
+    "source_sha256": "32eacce8edca5702c42abe2dbdd893757f9d734ac4a1641e7300002d73211084",
+    "transformation": "Historical assignment, hashes and tree; no private values"
+  },
+  {
+    "path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/raw_rule_constraint/raw/results.jsonl",
+    "source_path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/raw_rule_constraint/raw/results.jsonl",
+    "source_sha256": "4a8bf3c49972a9740a0a6eb8986ed4dcd4df1ef09e0d50c5381953e31f10da10",
+    "transformation": "Private artifact paths replaced; historical result_hash retained; public_record_hash added"
+  },
+  {
+    "path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/raw_ruleshield_dt/run_manifest.json",
+    "source_path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/raw_ruleshield_dt/run_manifest.json",
+    "source_sha256": "9082c61b43a6d8523d7d56e70451b17c1fe2f078fc93f8eedea78a0c9d5b01fd",
+    "transformation": "Historical assignment, hashes and tree; no private values"
+  },
+  {
+    "path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/raw_ruleshield_dt/raw/results.jsonl",
+    "source_path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/raw_ruleshield_dt/raw/results.jsonl",
+    "source_sha256": "59ef94b55ccd88736e1ed8062c99e25c77f38540c133546514fa1827c17cf134",
+    "transformation": "Private artifact paths replaced; historical result_hash retained; public_record_hash added"
+  },
+  {
+    "path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/raw_policy_input_cf/run_manifest.json",
+    "source_path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/raw_policy_input_cf/run_manifest.json",
+    "source_sha256": "608cae8d0248ecf06780d2b235c4817cae803f3d7dcd1929138a3f71203731bc",
+    "transformation": "Historical assignment, hashes and tree; no private values"
+  },
+  {
+    "path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/raw_policy_input_cf/raw/results.jsonl",
+    "source_path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/raw_policy_input_cf/raw/results.jsonl",
+    "source_sha256": "25c647653cf9045c2d3730d3c1b16329eb159407faa6b7bb8e8d3a8f22ef9418",
+    "transformation": "Private artifact paths replaced; historical result_hash retained; public_record_hash added"
+  },
+  {
+    "path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/raw_eddc/run_manifest.json",
+    "source_path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/raw_eddc/run_manifest.json",
+    "source_sha256": "d197c84bb664c2fb4dfcb1f64572534fcbc062dc1a1680d2219ac6c2d35f4076",
+    "transformation": "Historical assignment, hashes and tree; no private values"
+  },
+  {
+    "path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/raw_eddc/raw/results.jsonl",
+    "source_path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/raw_eddc/raw/results.jsonl",
+    "source_sha256": "903ce542838a96278736c761b6005688710d5158e2c1b3989dd98bf9787503b1",
+    "transformation": "Public projection of 100 saved EDDC outputs: retain capture identity, selected outcome, explanation fields and evidence positions; omit invocation traces, transport data and service identifiers. Recompute the public output hash. Preserve historical result_hash and recompute public_record_hash."
+  },
+  {
+    "path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/raw_bentham_evaluation/raw/api_request_ledger.jsonl",
+    "source_path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/raw_bentham_evaluation/raw/api_request_ledger.jsonl",
+    "source_sha256": "af9ddfff6021f97da1f1fedb02ded2d3bb13ccae856e39c9cf0ae4a3ad885262",
+    "transformation": "Only parse terminal bindings; request/account/timing/usage metadata excluded"
+  },
+  {
+    "path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/raw_policy_input_cf/weights_identity.json",
+    "source_path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260913_deepseek_flash_batch01/raw_policy_input_cf/weights_identity.json",
+    "source_sha256": "31c5c79c19229b4a8f72e181f9d19b1546220a638c105d830c953bfbae6b48e8",
+    "transformation": "Weight file hashes only; private directory and weights excluded"
+  },
+  {
+    "path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260918_paper_automatic_analysis_v21_02/main100_eddc/records.jsonl",
+    "source_path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260918_paper_automatic_analysis_v21_02/main100_eddc/records.jsonl",
+    "source_sha256": "d5b11557ba99272cc62cf64b3cee3c06948281be74dd67fd5b56a9d0332fa84f",
+    "transformation": "Saved labels, native text, spans and evidence; private metadata paths replaced"
+  },
+  {
+    "path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260918_paper_automatic_analysis_v21_02/main100_eddc/summary.json",
+    "source_path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260918_paper_automatic_analysis_v21_02/main100_eddc/summary.json",
+    "source_sha256": "21ed40a5a67376d1c9c3cc0818e3ff52791acdcb75c7de4d1e8eff9c2161ce12",
+    "transformation": "Saved factual summary; development check kept separate"
+  },
+  {
+    "path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260918_paper_automatic_analysis_v21_02/eval100_eddc/records.jsonl",
+    "source_path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260918_paper_automatic_analysis_v21_02/eval100_eddc/records.jsonl",
+    "source_sha256": "41611617b9956166ac3ef8577801f92e30dd04002a9631ab938cf3b06dd317dd",
+    "transformation": "Saved labels, native text, spans and evidence; private metadata paths replaced"
+  },
+  {
+    "path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260918_paper_automatic_analysis_v21_02/eval100_eddc/summary.json",
+    "source_path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260918_paper_automatic_analysis_v21_02/eval100_eddc/summary.json",
+    "source_sha256": "23a3028ff2abd1cc4f824e75bcd0ce05f66ffd30af8bbc010124f0e44bbfe8a2",
+    "transformation": "Saved factual summary; development check kept separate"
+  },
+  {
+    "path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260918_paper_automatic_analysis_v21_02/dev10_eddc/records.jsonl",
+    "source_path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260918_paper_automatic_analysis_v21_02/dev10_eddc/records.jsonl",
+    "source_sha256": "de4e36412026fba6a424737fb0792ab8ad4f556b12af0f04435074645d3b9ca4",
+    "transformation": "Saved labels, native text, spans and evidence; private metadata paths replaced"
+  },
+  {
+    "path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260918_paper_automatic_analysis_v21_02/dev10_eddc/summary.json",
+    "source_path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260918_paper_automatic_analysis_v21_02/dev10_eddc/summary.json",
+    "source_sha256": "a3f46baf13e4825a4819709347194ec0a3faf180e1ef2ba0b42712570a5ccc61",
+    "transformation": "Saved factual summary; development check kept separate"
+  },
+  {
+    "path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260918_paper_automatic_analysis_v21_02/eval100_eddc/claims.jsonl",
+    "source_path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260918_paper_automatic_analysis_v21_02/eval100_eddc/claims.jsonl",
+    "source_sha256": "6afbdf44183046180a5d7d5d8d81be0a8923e0c8644cc0102b39aeab6ecad3f9",
+    "transformation": "Saved facts and original explanation spans"
+  },
+  {
+    "path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260918_paper_automatic_analysis_v21_02/eval100_eddc/excluded.jsonl",
+    "source_path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260918_paper_automatic_analysis_v21_02/eval100_eddc/excluded.jsonl",
+    "source_sha256": "705674bc78fa12c59ed5a7cbc9126225a21019284801c5d92fb978cb287a49bb",
+    "transformation": "Saved facts and original explanation spans"
+  },
+  {
+    "path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260918_paper_automatic_analysis_v21_02/typed_diagnostics.json",
+    "source_path": "eddc/contrast_experiment/frozen_verifiability_outputs/20260918_paper_automatic_analysis_v21_02/typed_diagnostics.json",
+    "source_sha256": "4241e355744370698a5e08b9acd0f205c708308886f7419eb24dbbc886a623b9",
+    "transformation": "Saved reference metrics"
+  },
+  {
+    "path": "eddc/paper/my_paper/EDDC-paper/experiment_revision_20260912/data/castro_reported_rewards.csv",
+    "source_path": "eddc/paper/my_paper/EDDC%E8%8B%B1%E6%96%87/experiment_revision_20260912/data/castro_reported_rewards.csv",
+    "source_sha256": "1e0a4098dc5e4a6ecd4bde0b85d7125892dbda8900a09d41adea4b53889221ab",
+    "transformation": "External published values, unchanged",
+    "source_path_encoding": "URL-percent-encoded UTF-8"
+  }
+]
