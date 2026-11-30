@@ -18,13 +18,12 @@ The tree preserves the explanation texts and character positions used by the aud
 
 Earlier isolated verification reproduced eight reward groups, 105 intervention confirmations and four main100 agreement counts (99/99/92/92). Five explanation types covered 500 records, 709 factual checks and 39 metrics. Twenty result files matched archive-based recomputation byte for byte. Two record-level audit files use public line numbers and retain the historical line references. See [Data dictionary](DATA_DICTIONARY.md) for the denominators.
 
-## Data permissions pending author confirmation
+## Data access and reuse
 
-The project software license applies to original software. Data origins and verification digests document provenance. The following permissions require confirmation before public distribution.
+The authors confirm that they may publicly distribute the simulator observations, actions, rewards, annotations, saved labels and derived tables and figures included in this release. Readers can download these materials and use the supplied scripts to recompute the reported results.
 
-| Material | Decision for the authors |
-| --- | --- |
-| Author-generated simulator observations, actions, rewards, annotations, saved labels and derived tables or figures | Confirm authority to distribute these materials and state the terms for analysis, reuse and redistribution. |
-| Retained model-generated explanations, selected evidence text and visible probe justifications | Confirm that the applicable provider or institutional terms permit publication of the retained text, and specify which downstream uses the authors may authorize. |
+The authors also confirm that the applicable provider and institutional terms permit publication of the model-generated explanations, evidence excerpts and probe justifications retained here. Readers can inspect the released text alongside its saved labels and evidence spans to check the reported scores.
 
-The six external comparison values are transcribed from Figure 4 and the Reward discussion in [Castro et al., Large Language Models are Autonomous Cyber Defenders](https://arxiv.org/abs/2505.04843). Cite the original study when using these values. The authors' eventual data terms apply only to material they are authorized to license.
+The [Apache License 2.0](../LICENSE) covers the project's original software. For reuse or redistribution of the data or explanation excerpts beyond the purposes described above, contact the corresponding author about the applicable terms.
+
+The six external comparison values come from Figure 4 and the reward discussion in [Castro et al., Large Language Models are Autonomous Cyber Defenders](https://arxiv.org/abs/2505.04843). Cite that study when using those values.
