@@ -27,7 +27,7 @@ Each output directory must be new. The [quick start](QUICKSTART.md) describes th
 - [Analysis scripts](analysis/), [summary tables](data/), [record-level inputs](data/recompute/) and [paper-to-file index](docs/PAPER_MAP.md). The public data include the necessary explanation texts, simulated observations, actions, rewards and saved verification labels. Recomputation requires neither model credentials nor policy weights.
 - [External dependencies and online reproduction](docs/REPRODUCIBILITY.md). Readers can recompute the saved results with a single command. New simulations require external policy code, verified weights and additional runtime integration. The public package includes the EDDC decision pipeline and omits the integrated online evaluator.
 
-See [public data and permissions pending author confirmation](docs/PUBLIC_DATA.md) for data terms and provenance.
+See [Public data](docs/PUBLIC_DATA.md) for data sources, publication permissions and reuse information.
 
 The [root license](LICENSE) covers original project software. The [third-party inventory](docs/THIRD_PARTY.md) identifies the licenses of distributed components and the pinned sources of external dependencies.
 
